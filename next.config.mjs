@@ -9,6 +9,9 @@ const nextConfig = {
         "monaco-editor/editor/common/commands/shiftCommand.js",
     },
   },
+  experimental: {
+    agentUpgrade: false,
+  }
 };
 
 export default nextConfig;
