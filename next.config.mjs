@@ -11,7 +11,8 @@ const nextConfig = {
   },
   experimental: {
     agentUpgrade: false,
-  }
+  },
+  agentRules: false
 };
 
 export default nextConfig;
